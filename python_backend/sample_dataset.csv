@@ -1,0 +1,6 @@
+title,category,price_gbp,availability,rating,source_url
+"A Light in the Attic",Poetry,51.77,In stock,3,https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html
+"Tipping the Velvet",Historical Fiction,53.74,In stock,1,https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html
+"Soumission",Fiction,50.10,In stock,1,https://books.toscrape.com/catalogue/soumission_998/index.html
+"Sharp Objects",Mystery,47.82,In stock,4,https://books.toscrape.com/catalogue/sharp-objects_997/index.html
+"Sapiens: A Brief History of Humankind",History,54.23,In stock,5,https://books.toscrape.com/catalogue/sapiens-a-brief-history-of-humankind_996/index.html

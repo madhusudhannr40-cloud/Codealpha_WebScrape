@@ -1,0 +1,6 @@
+{
+  "name": "WebScrape",
+  "description": "Intelligent web scraping, structured data extraction, data cleaning, and custom dataset generator dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
